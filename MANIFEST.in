@@ -2,7 +2,10 @@ include README.md
 include LICENSE
 include QUICKSTART.md
 include RELEASE_GUIDE.md
+include CHANGELOG.md
+include CONTRIBUTING.md
 include .env.example
 include config.example.yaml
 recursive-include examples *
 recursive-include thinkai *.py
+recursive-include thinkai py.typed

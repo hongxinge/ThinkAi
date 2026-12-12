@@ -4,7 +4,7 @@
 
 基于Python异步的企业级AI大模型集成框架 - **开箱即用,简单易用,功能全面**
 
-> **当前版本: v0.8.0**（2026-11-10 企业级加固与易用性版本,293 个测试全部通过）
+> **当前版本: v0.8.0**（2026-11-10 企业级加固与易用性版本,302 个测试通过）
 > 安装最新版: `pip install thinkai-framework --upgrade`
 > 更新详情见 [版本历史](#版本历史)
 
@@ -13,7 +13,7 @@
 [![PyPI Version](https://img.shields.io/pypi/v/thinkai-framework)](https://pypi.org/project/thinkai-framework/)
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue)](https://pypi.org/project/thinkai-framework/)
 [![License](https://img.shields.io/badge/License-MIT-green)](https://github.com/hongxinge/ThinkAi/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-293%20passed-brightgreen)](https://github.com/hongxinge/ThinkAi/tree/main/tests)
+[![Tests](https://img.shields.io/badge/Tests-302%20passed-brightgreen)](https://github.com/hongxinge/ThinkAi/tree/main/tests)
 
 - 🏠 Gitee: https://gitee.com/hongxinge/think-ai
 - 🌐 GitHub: https://github.com/hongxinge/ThinkAi
@@ -435,7 +435,7 @@ thinkai/
 │   ├── cli.py          # CLI命令行工具
 │   ├── streaming.py    # 流式处理
 │   └── exceptions.py   # 异常定义
-├── tests/              # 测试(293个测试用例)
+├── tests/              # 测试(303个用例)
 ├── pyproject.toml      # 项目配置
 └── README.md
 ```

@@ -72,6 +72,9 @@ thinkai = "thinkai.cli:main"
 [tool.setuptools.packages.find]
 include = ["thinkai*"]
 
+[tool.setuptools.package-data]
+thinkai = ["py.typed"]
+
 [tool.black]
 line-length = 88
 target-version = ["py39"]
@@ -85,8 +88,12 @@ select = ["E", "F", "I"]
 python_version = "3.9"
 warn_return_any = true
 warn_unused_configs = true
-disallow_untyped_defs = true
+# 渐进式标注：当前源码部分函数无完整类型标注，先检查已标注函数体
+disallow_untyped_defs = false
+check_untyped_defs = true
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"

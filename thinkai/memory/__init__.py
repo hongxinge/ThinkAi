@@ -1,4 +1,5 @@
 """Agent记忆系统 - 长期记忆和跨会话记忆"""
+from abc import ABC, abstractmethod
 from typing import Optional, List, Dict, Any
 from datetime import datetime
 import json
@@ -43,24 +44,30 @@ class MemoryItem(BaseModel):
         return f"MemoryItem(content='{preview}', type={self.memory_type}, importance={self.importance})"
 
 
-class MemoryStore:
+class MemoryStore(ABC):
     """记忆存储后端 - 抽象接口"""
 
+    @abstractmethod
     async def save(self, memory: MemoryItem) -> str:
         raise NotImplementedError
 
+    @abstractmethod
     async def get(self, memory_id: str) -> Optional[MemoryItem]:
         raise NotImplementedError
 
+    @abstractmethod
     async def search(self, query: str, limit: int = 10) -> List[MemoryItem]:
         raise NotImplementedError
 
+    @abstractmethod
     async def list_by_type(self, memory_type: str, limit: int = 50) -> List[MemoryItem]:
         raise NotImplementedError
 
+    @abstractmethod
     async def delete(self, memory_id: str) -> bool:
         raise NotImplementedError
 
+    @abstractmethod
     async def clear(self) -> None:
         raise NotImplementedError
 
