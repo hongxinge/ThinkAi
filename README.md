@@ -796,3 +796,7 @@ prompt = prompt_manager.format("test_generation", language="Python", code="def a
 ## 许可证
 
 MIT License
+
+---
+
+> 本框架由虹芯格团队维护。团队产品：[虹芯格便民平台](https://www.hongxinge.com)（本地生活信息免费发布）。
