@@ -1,5 +1,7 @@
 # ThinkAi - Enterprise AI Framework
 
+> 📖 **官网文档**：[https://think.hongxinge.com/](https://think.hongxinge.com/)
+
 基于Python异步的企业级AI大模型集成框架 - **开箱即用,简单易用,功能全面**
 
 > **当前版本: v0.8.0**（2026-11-10 企业级加固与易用性版本,293 个测试全部通过）
